@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="TITAN MODE — Premium Anime Gym Gear in Bangladesh. Lever Belts, Wrist Wraps, Active Wear & more.">
+  <title>TITAN MODE — Premium Gym Gear Bangladesh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════ SPLASH ═══════════════════════ -->
+<div id="splash">
+  <div class="splash-grid"></div>
+  <div class="splash-glow"></div>
+  <div class="splash-content">
+    <div class="splash-line"></div>
+    <div class="splash-logo">TITAN<em>MODE</em></div>
+    <div class="splash-tagline">Engineered for Dominance</div>
+    <div class="splash-bar-wrap">
+      <div class="splash-bar"><div class="splash-progress"></div></div>
+    </div>
+    <button class="splash-enter" onclick="enterSite()">Enter Site →</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════ NOTICE BAR ═══════════════════════ -->
+<div class="notice">
+  <div class="notice-inner">
+    <span>Free Shipping on Prepaid Orders</span><span>◆</span>
+    <span>Cash on Delivery Available</span><span>◆</span>
+    <span>Use Code TITANMODE10 — Save ৳100</span><span>◆</span>
+    <span>Nationwide Delivery Bangladesh</span><span>◆</span>
+    <span>Free Shipping on Prepaid Orders</span><span>◆</span>
+    <span>Cash on Delivery Available</span><span>◆</span>
+    <span>Use Code TITANMODE10 — Save ৳100</span><span>◆</span>
+    <span>Nationwide Delivery Bangladesh</span><span>◆</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════ SIDEBAR ═══════════════════════ -->
+<div class="sb-overlay" id="sbOverlay" onclick="closeSB()"></div>
+<aside class="sidebar" id="sidebar">
+  <div class="sb-head">
+    <span class="sb-logo">Titan Mode</span>
+    <button class="sb-close" onclick="closeSB()">✕</button>
+  </div>
+  <div class="sb-lbl">Categories</div>
+  <nav class="sb-nav" id="sbNav"></nav>
+</aside>
+
+<!-- ═══════════════════════ TOPBAR ═══════════════════════ -->
+<header class="topbar">
+  <button class="menu-btn" onclick="openSB()" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="#home" class="top-logo" onclick="event.preventDefault();goTo('#home')">TITAN<em>MODE</em></a>
+  <nav class="top-nav" id="topNav"></nav>
+  <div class="top-right">
+    <div class="promo-pill">TITANMODE10</div>
+    <button class="cart-btn" onclick="openCart()" aria-label="Open cart">
+      🛒<span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-eye">Bangladesh's #1 Powerlifting Gear</div>
+    <h1 class="hero-title">UNLOCK<br><em>TITAN</em><br>MODE</h1>
+    <p class="hero-sub">Premium anime lifting belts, wrist wraps, activewear and gym accessories. Built for powerlifters. Designed to dominate.</p>
+    <div class="hero-btns">
+      <button class="btn-prim" onclick="goTo('#all-products')">Shop Now ↓</button>
+      <button class="btn-out"  onclick="goTo('#categories')">All Categories</button>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-n">500+</div><div class="stat-l">Happy Athletes</div></div>
+      <div><div class="stat-n">41+</div><div class="stat-l">Products</div></div>
+      <div><div class="stat-n">BD-Wide</div><div class="stat-l">Delivery</div></div>
+    </div>
+  </div>
+  <div class="hero-imgs">
+    <div class="hero-img-stack" id="heroImgs"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ MARQUEE ═══════════════════════ -->
+<div class="mq">
+  <div class="mq-inner">
+    <span class="mq-item">Lever Belts <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Prong Belts <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Anime Wrist Wraps <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Active Wear <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Lifting Straps <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Knee Sleeves <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Gym Gloves <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Free Shipping Prepaid <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Cash on Delivery <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Lever Belts <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Prong Belts <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Anime Wrist Wraps <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Active Wear <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Lifting Straps <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Knee Sleeves <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Gym Gloves <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Free Shipping Prepaid <span class="mq-dot">◆</span></span>
+    <span class="mq-item">Cash on Delivery <span class="mq-dot">◆</span></span>
+  </div>
+</div>
+
+<!-- ═══════════════════════ CATEGORIES ═══════════════════════ -->
+<section id="categories">
+  <div class="sec-head">
+    <div>
+      <div class="sec-eyebrow">Browse</div>
+      <h2 class="sec-title">Shop by <span>Category</span></h2>
+    </div>
+  </div>
+  <div class="cat-grid" id="catGrid"></div>
+</section>
+
+<!-- ═══════════════════════ GYM BELTS (with subcats) ═══════════════════════ -->
+<section id="gym-belts">
+  <div class="sec-head">
+    <div>
+      <div class="sec-eyebrow">Powerlifting</div>
+      <h2 class="sec-title">Gym <span>Belts</span></h2>
+    </div>
+  </div>
+  <div class="subcat-tabs">
+    <button class="sc-tab on" onclick="setBeltTab('all',this)">All Belts</button>
+    <button class="sc-tab"    onclick="setBeltTab('Lever Belts',this)">Lever Belts</button>
+    <button class="sc-tab"    onclick="setBeltTab('Prong Belts',this)">Prong Belts</button>
+  </div>
+  <div id="beltSubcats"></div>
+</section>
+
+<!-- ═══════════════════════ FEATURED ═══════════════════════ -->
+<section id="featured" style="background:var(--mid)">
+  <div class="sec-head">
+    <div>
+      <div class="sec-eyebrow">Bestsellers</div>
+      <h2 class="sec-title">Featured <span>Products</span></h2>
+    </div>
+    <button class="view-all-btn" onclick="goTo('#all-products')">View All →</button>
+  </div>
+  <div class="feat-grid" id="featGrid"></div>
+</section>
+
+<!-- ═══════════════════════ ALL PRODUCTS ═══════════════════════ -->
+<section id="all-products">
+  <div class="sec-head">
+    <div>
+      <div class="sec-eyebrow">Full Catalogue</div>
+      <h2 class="sec-title">All <span>Products</span></h2>
+    </div>
+  </div>
+  <div class="cat-tabs" id="catTabs"></div>
+  <div class="prod-grid" id="prodGrid"></div>
+</section>
+
+<!-- ═══════════════════════ PROMO BAR ═══════════════════════ -->
+<div class="promo-bar">
+  <div>
+    <div class="promo-title">Save ৳100 Today</div>
+    <div class="promo-sub">Apply at checkout · Valid on all orders</div>
+  </div>
+  <div class="promo-code-box">
+    <div>
+      <div class="promo-lbl">Promo Code</div>
+      <div class="promo-val">TITANMODE10</div>
+    </div>
+    <button class="copy-btn" onclick="copyCode()">Copy</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════ INFO STRIPS ═══════════════════════ -->
+<div class="info-strips">
+  <div class="istrip"><div class="iicon">🚀</div><div><div class="ititle">Fast Delivery</div><div class="idesc">Nationwide Bangladesh</div></div></div>
+  <div class="istrip"><div class="iicon">💳</div><div><div class="ititle">Cash on Delivery</div><div class="idesc">Pay on arrival</div></div></div>
+  <div class="istrip"><div class="iicon">✅</div><div><div class="ititle">100% Genuine</div><div class="idesc">Authentic gym gear</div></div></div>
+  <div class="istrip"><div class="iicon">📞</div><div><div class="ititle">Support</div><div class="idesc">Help choosing gear</div></div></div>
+</div>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer>
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <div class="flogo">TITAN MODE</div>
+      <p>Premium gym gear and activewear for powerlifters across Bangladesh. Engineered for power. Designed for style.</p>
+    </div>
+    <div class="foot-col">
+      <div class="foot-col-title">Gym Gear</div>
+      <a href="#gym-belts" onclick="event.preventDefault();goTo('#gym-belts')">Lever Belts</a>
+      <a href="#gym-belts" onclick="event.preventDefault();goTo('#gym-belts')">Prong Belts</a>
+      <a href="#all-products" onclick="event.preventDefault();filterCat('Lifting Straps');goTo('#all-products')">Lifting Straps</a>
+      <a href="#all-products" onclick="event.preventDefault();filterCat('Anime Wrist Wraps');goTo('#all-products')">Wrist Wraps</a>
+      <a href="#all-products" onclick="event.preventDefault();filterCat('Gym Gloves');goTo('#all-products')">Gym Gloves</a>
+    </div>
+    <div class="foot-col">
+      <div class="foot-col-title">Active Wear</div>
+      <a href="#all-products" onclick="event.preventDefault();filterCat('Active Wear');goTo('#all-products')">Drop Shoulder</a>
+      <a href="#all-products" onclick="event.preventDefault();filterCat('Active Wear');goTo('#all-products')">Joggers</a>
+      <a href="#all-products" onclick="event.preventDefault();filterCat('Active Wear');goTo('#all-products')">Tank Tops</a>
+      <a href="#all-products" onclick="event.preventDefault();filterCat('Knee Sleeves');goTo('#all-products')">Knee Sleeves</a>
+    </div>
+    <div class="foot-col">
+      <div class="foot-col-title">Info</div>
+      <a href="#">Shipping Policy</a>
+      <a href="#">Return Policy</a>
+      <a href="#">Size Guide</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>© 2025 TITAN MODE. All rights reserved.</p>
+    <div class="socials">
+      <a href="#">IG</a>
+      <a href="#">YT</a>
+      <a href="#">FB</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════ CART DRAWER ═══════════════════════ -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <div class="cart-head-title">Cart <span id="cartItemCount" style="font-size:13px;color:var(--dim);font-weight:400"></span></div>
+    <button class="cart-x" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot" id="cartFoot" style="display:none">
+    <div class="cart-total-row">
+      <div class="cart-total-lbl">Total</div>
+      <div class="cart-total-val" id="cartTotal">৳0</div>
+    </div>
+    <button class="checkout-btn" onclick="openCheckout()">Checkout →</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════ PRODUCT MODAL ═══════════════════════ -->
+<div class="pmod-overlay" id="pmodOverlay">
+  <div class="pmod" id="pmod">
+    <button class="pmod-close" onclick="closePMod()">✕</button>
+    <div class="pmod-gallery">
+      <div class="gal-main">
+        <div class="gal-track" id="galTrack"></div>
+        <button class="gal-prev" onclick="galMove(-1)">‹</button>
+        <button class="gal-next" onclick="galMove(1)">›</button>
+        <div class="gal-counter" id="galCounter">1/1</div>
+      </div>
+      <div class="gal-thumbs" id="galThumbs"></div>
+    </div>
+    <div class="pmod-info" id="pmodInfo"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ CHECKOUT MODAL ═══════════════════════ -->
+<div class="chk-overlay" id="chkOverlay">
+  <div class="chk-modal">
+    <div class="chk-head">
+      <div class="chk-title">Checkout</div>
+      <button class="chk-x" onclick="closeCheckout()">✕</button>
+    </div>
+    <div class="chk-body" id="chkBody"></div>
+    <div class="chk-foot" id="chkFoot">
+      <button class="btn-cancel" onclick="closeCheckout()">Cancel</button>
+      <button class="btn-place"  id="placeBtn" onclick="placeOrder()">Place Order →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ TOAST ═══════════════════════ -->
+<div class="toast" id="toast"></div>
+
+<!-- ═══════════════════════ SCRIPTS ═══════════════════════ -->
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
